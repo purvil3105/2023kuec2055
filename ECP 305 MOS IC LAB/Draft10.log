@@ -1,0 +1,70 @@
+Circuit: * C:\Users\iiitk\Documents\2023kuec2055\ECP 305 MOS IC LAB\Draft10.asc
+
+WARNING: Less than two connections to node N001.  This node is used by V1.
+Instance "m:x4:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x4:4": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x4:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x4:3": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x3:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x3:4": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x3:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x3:3": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x2:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x2:4": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x2:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x2:3": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x1:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x1:4": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x1:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x1:3": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x4:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x4:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x4:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x4:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x3:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x3:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x3:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x3:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x2:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x2:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x2:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x2:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x1:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x1:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:x1:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:x1:1": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration for .op point succeeded.
+Ignoring empty pin current: Ix(x1:vhigh)
+Ignoring empty pin current: Ix(x1:vlow)
+Ignoring empty pin current: Ix(x2:vhigh)
+Ignoring empty pin current: Ix(x2:vlow)
+Ignoring empty pin current: Ix(x3:vhigh)
+Ignoring empty pin current: Ix(x3:vlow)
+Ignoring empty pin current: Ix(x4:vhigh)
+Ignoring empty pin current: Ix(x4:vlow)
+Ignoring empty pin current: Ix(x1:vhigh)
+Ignoring empty pin current: Ix(x1:vlow)
+Ignoring empty pin current: Ix(x2:vhigh)
+Ignoring empty pin current: Ix(x2:vlow)
+Ignoring empty pin current: Ix(x3:vhigh)
+Ignoring empty pin current: Ix(x3:vlow)
+Ignoring empty pin current: Ix(x4:vhigh)
+Ignoring empty pin current: Ix(x4:vlow)
+
+Date: Thu Sep 25 10:53:20 2025
+Total elapsed time: 0.069 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 2560
+traniter = 2544
+tranpoints = 1271
+accept = 1219
+rejected = 52
+matrix size = 18
+fillins = 2
+solver = Normal
+Matrix Compiler1: 1.69 KB object code size  0.2/0.1/[0.1]
+Matrix Compiler2: off  [0.1]/0.2/0.3
+

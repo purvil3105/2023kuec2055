@@ -1,0 +1,23 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -48 32 -48 -32
+LINE Normal 48 32 -48 32
+LINE Normal 48 -32 -48 -32
+LINE Normal 80 -32 48 -32
+LINE Normal 80 32 48 32
+ARC Normal 64 -32 96 32 80 32 80 -32
+PIN -48 -16 RIGHT 8
+PINATTR PinName Vin1
+PINATTR SpiceOrder 1
+PIN -48 16 RIGHT 8
+PINATTR PinName Vin2
+PINATTR SpiceOrder 2
+PIN 96 0 LEFT 8
+PINATTR PinName Vout
+PINATTR SpiceOrder 3
+PIN 16 -32 BOTTOM 8
+PINATTR PinName Vdd
+PINATTR SpiceOrder 4
+PIN 16 32 TOP 8
+PINATTR PinName GND
+PINATTR SpiceOrder 5

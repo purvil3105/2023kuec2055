@@ -1,0 +1,24 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -16 -32 64 -32
+LINE Normal -16 32 -16 -32
+LINE Normal 65 33 -16 32
+LINE Normal 94 -32 64 -32
+LINE Normal 65 33 94 33
+CIRCLE Normal 143 10 121 -12
+ARC Normal 64 -32 121 33 94 33 94 -32
+PIN -16 -16 RIGHT 8
+PINATTR PinName Vin1
+PINATTR SpiceOrder 1
+PIN -16 16 RIGHT 8
+PINATTR PinName Vin2
+PINATTR SpiceOrder 2
+PIN 144 0 LEFT 8
+PINATTR PinName Vout
+PINATTR SpiceOrder 3
+PIN 48 -32 BOTTOM 8
+PINATTR PinName Vhigh
+PINATTR SpiceOrder 4
+PIN 48 32 TOP 8
+PINATTR PinName Vlow
+PINATTR SpiceOrder 5
